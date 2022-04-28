@@ -7,8 +7,8 @@ This has many applications in security domain or even software engineering in ge
 * Shellcode Execution 
 * Malicious shared memory usage
  
-On the other hand, it can also be helpful for Software developers, who wish to have an eagle eye on the memory allocations 
-•	Finding Memory Leaks
-•	Error detection for debugging purposes.
+On the other hand, it can also be helpful for Software developers, who wish to have an eagle eye on the memory allocations like
+* Finding Memory Leaks
+* Error detection for debugging purposes.
 
 The is possible as Memfini is capable of monitoring memory allocations on User space, Kernel space as well as some under looked allocations like PCI device mapping etc. It provides a command line interface with multiple filters, allowing a user to interact with the logs generated & get the required data. Currently, the user will be able to filter the events by individual process, type of access etc.
